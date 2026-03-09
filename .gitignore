@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Spark and temporary files
+spark-warehouse/
+derby.log
+metastore_db/
+checkpoint/
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
